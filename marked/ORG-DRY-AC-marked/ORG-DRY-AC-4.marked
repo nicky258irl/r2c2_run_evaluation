@@ -1,0 +1,48 @@
+<D001>
+We are Groot;100
+1;ORG-PO-1;2;We are Groot
+</D001>
+
+<D002>
+Episode IV;100
+1;ORG-PO-2;1;Episode IV was released in 1977
+2;ORG-PO-2;2;Star Wars: Episode IV - A New Hope was released in 1997
+3;ORG-PO-2;2;Star Wars: Episode I - The Phantom Menace 3D was released in 2012
+4;ORG-PO-2;3;Star Wars Episode I was released in 1999
+5;ORG-PO-2;4;Star Wars: Episode IV – A New Hope was released before the prequel trilogy
+6;ORG-PO-1;5;Episode IV was released earlier than Episode I
+7;ORG-PO-2;8;Star Wars: Episode I – The Phantom Menace (1999)
+</D002>
+
+<D003>
+4;100
+1;ORG-PO-2;1;John Wick: Chapter 2 (2017) doubled the box-office take of John Wick
+2;ORG-PO-2;1;John Wick: Chapter 3 – Parabellum (2019), which nearly quadrupled the box-office take of John Wick
+3;ORG-PO-2;1;A fourth film, John Wick: Chapter 4, was released in March 2023
+4;ORG-PO-2;1;A fifth chapter of the John Wick series is in development
+5;ORG-PO-1;4;John Wick: Chapter 4 was released in 2023
+6;ORG-PO-1;4;Development on a fifth John Wick film began in 2017
+7;ORG-PO-1;4;Ballerina is a spin-off of the John Wick franchise
+8;ORG-PO-1;4;John Wick: Chapter 3 – Parabellum was released in 2019
+9;ORG-PO-1;5;Bates scored the first four John Wick movies.
+10;ORG-PO-2;5;John Wick: Chapter 3 – Parabellum is the third installment in the John Wick franchise.
+</D003>
+
+<D004>
+Chris Evans;85
+B1;ORG-PO-2;2;Anthony Mackie starred in The Manchurian Candidate and later played Captain America.
+B2;ORG-PO-1;4;The Manchurian Candidate (1962) starred an actor who later played Captain America.
+B3;ORG-PO-1;5;The Manchurian Candidate (2004) starred Denzel Washington, but the actor who later played Captain America is Chris Evans.
+B4;ORG-PO-1;6;Chris Evans played Captain America
+5;ORG-PO-1;6;Denzel Washington starred in The Manchurian Candidate
+6;ORG-PO-1;8;The Manchurian Candidate (2004)
+</D004>
+
+<D005>
+Captain America;100
+1;ORG-PO-2;1;Rogers proves worthy to wield Mjolnir during the battle against Thanos.
+2;ORG-PO-2;3;Rogers uses Mjolnir against Thanos
+3;ORG-PO-2;4;Rogers proves worthy to wield Thor's hammer Mjolnir.
+4;ORG-PO-2;8;Vision lifted and handed Mjolnir to Thor
+5;ORG-PO-1;8;Groot used his own arm as a handle to finish the axe and heal Thor.
+</D005>

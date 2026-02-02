@@ -1,0 +1,46 @@
+<D001>
+We are Groot;100
+B1;ORG-PO-2;1;Groot's last words were 'We are Groot'.
+2;ORG-PO-1;2;Groot's last words before sacrificing his life were 'We are Groot'.
+B3;ORG-PO-1;3;Groot utters 'We are Groot' as he sacrifices himself in Guardians of the Galaxy.
+4;ORG-PO-2;8;Groot
+</D001>
+
+<D002>
+Episode IV;100
+1;ORG-PO-2;1;Episode I was released in 1999
+B2;ORG-PO-2;2;Star Wars: Episode I - The Phantom Menace was released in 1999
+3;ORG-PO-1;3;Star Wars: Episode IV - A New Hope was released in 1977
+4;ORG-PO-2;4;Episode IV was released before Episode I
+5;ORG-PO-1;12;Episode IV had already been released by 1980
+6;ORG-PO-1;12;Episode I would have explored the methodology of the Jedi
+</D002>
+
+<D003>
+4;100
+1;ORG-PO-2;1;There are 4 John Wick movies, excluding spin-offs.
+2;ORG-PO-2;12;There are four John Wick franchise films.
+</D003>
+
+<D004>
+Chris Evans;100
+B1;ORG-PO-1;1;Frank Sinatra starred in The Manchurian Candidate.
+B2;ORG-PO-2;1;Chris Evans starred in a movie called The Manchurian Candidate and later played Captain America.
+3;ORG-PO-2;2;Anthony Mackie
+4;ORG-PO-2;4;Chris Evans starred in Captain America movies
+5;ORG-PO-2;4;Chris Evans was in Avengers
+B6;ORG-PO-1;4;Chris Evans played Captain America
+7;ORG-PO-2;6;Anthony Mackie starred in Captain America and played the role of Wilson.
+8;ORG-PO-1;6;Denzel Washington starred in a movie called The Manchurian Candidate
+9;ORG-PO-2;19;Chris Evans starred in Captain America: The Winter Soldier and played Captain America
+10;ORG-PO-2;19;Robert Redford starred in Captain America: The Winter Soldier
+</D004>
+
+<D005>
+Captain America;100
+1;ORG-PO-2;1;Captain America proved worthy to wield Mjolnir during the battle against Thanos.
+2;ORG-PO-2;3;Captain America managed to utilise Thor's hammer as a weapon against Thanos in one of the Avengers movies.
+3;ORG-PO-2;4;Rogers proves worthy to wield Thor's hammer Mjolnir.
+4;ORG-PO-2;8;Vision lifted and handed Mjolnir to Thor.
+B5;ORG-PO-1;14;Captain Marvel was able to wield Thor's hammer in Avengers: Endgame.
+</D005>

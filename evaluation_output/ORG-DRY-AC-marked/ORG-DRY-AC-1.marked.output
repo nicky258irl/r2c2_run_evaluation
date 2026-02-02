@@ -1,0 +1,54 @@
+<D001>
+I am Groot;20;NO
+N1;ORG-PO-1;2;I am Groot
+N2;ORG-PO-1;3;Groot sacrifices himself to shield the group.
+N3;ORG-PO-2;12;Groot (voice)
+B4;ORG-PO-2;18;Groot did not utter any sentence as he sacrificed himself in Guardians of the Galaxy.
+</D001>
+
+<D002>
+Episode IV;100;YES
+R1;ORG-PO-2;1;Episode IV was released earlier than Episode I
+N2;ORG-PO-2;2;1997
+B3;ORG-PO-1;3;1999
+N4;ORG-PO-1;3;Star Wars: Episode IV - A New Hope
+N5;ORG-PO-2;4;Episode I
+N6;ORG-PO-1;5;1978
+N7;ORG-PO-1;5;1979
+N8;ORG-PO-1;5;1981
+N9;ORG-PO-1;5;1982
+N10;ORG-PO-2;8;Star Wars: Episode I - The Phantom Menace
+</D002>
+
+<D003>
+4;90;YES
+R1;ORG-PO-2;1;There are 4 John Wick movies, excluding spin-offs.
+B2;ORG-PO-2;2;There are 4 John Wick movies
+N3;ORG-PO-2;6;John Wick (2014)
+N4;ORG-PO-2;6;John Wick: Chapter 2 (2017)
+N5;ORG-PO-2;6;John Wick: Chapter 3 – Parabellum (2019)
+B6;ORG-PO-2;18;There are no John Wick movies mentioned in the passage, excluding spin-offs.
+</D003>
+
+<D004>
+Anthony Mackie;80;YES
+B1;ORG-PO-1;1;Frank Sinatra
+B2;ORG-PO-1;1;Chris Evans
+R3;ORG-PO-2;1;Anthony Mackie
+B4;ORG-PO-2;2;Anthony Mackie starred in a movie called The Manchurian Candidate
+R5;ORG-PO-2;2;Anthony Mackie played Captain America
+B6;ORG-PO-2;4;Chris Evans starred in a movie called The Manchurian Candidate
+N7;ORG-PO-2;4;Chris Evans played Captain America
+B8;ORG-PO-1;4;Frank Sinatra starred in a movie called The Manchurian Candidate and later played Captain America
+N9;ORG-PO-1;6;Denzel Washington
+</D004>
+
+<D005>
+Rocket;100;NO
+N1;ORG-PO-2;1;Rocket
+R2;ORG-PO-2;4;Captain America
+N3;ORG-PO-1;4;Hawkeye
+N4;ORG-PO-1;13;Happy Hogan
+B5;ORG-PO-1;14;Captain Marvel
+N6;ORG-PO-1;15;She-Hulk
+</D005>

@@ -1,0 +1,24 @@
+<question>
+<qID>D001</qID>
+<q>What sentence did Groot utter as he sacrificed himself in Guardians of the Galaxy?</q>
+</question>
+
+<question>
+<qID>D002</qID>
+<q>Which Star Wars movie was released earlier, Episode I or Episode IV?</q>
+</question>
+
+<question>
+<qID>D003</qID>
+<q>How many John Wick movies are there, excluding spin-offs?</q>
+</question>
+
+<question>
+<qID>D004</qID>
+<q>Name the actor who starred in a movie called The Manchurian Candidate and later played Captain America.</q>
+</question>
+
+<question>
+<qID>D005</qID>
+<q>Apart from Thor, which Marvel hero managed to utilise Thor's "Hammer" as a weapon against Thanos in one of the Avengers movies?</q>
+</question>

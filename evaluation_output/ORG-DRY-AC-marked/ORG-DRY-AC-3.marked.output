@@ -1,0 +1,40 @@
+<D001>
+Groot sacrificing himself to shield the group;50;NO
+N1;ORG-PO-1;2;I am Groot
+R2;ORG-PO-1;2;We are Groot
+N3;ORG-PO-1;3;Groot sacrificing himself to shield the group
+</D001>
+
+<D002>
+Episode IV was released earlier than Episode I;100;YES
+R1;ORG-PO-2;1;Episode I was released in 1999
+N2;ORG-PO-2;2;1997 Star Wars: Episode IV - A New Hope
+N3;ORG-PO-2;2;1997 Star Wars: Episode V - The Empire Strikes Back
+N4;ORG-PO-2;2;1997 Star Wars: Episode VI - Return of the Jedi
+N5;ORG-PO-1;3;Episode I – The Phantom Menace
+N6;ORG-PO-1;3;Episode IV - A New Hope
+B7;ORG-PO-2;4;Episode IV - A New Hope was released after Episode I - The Phantom Menace
+N8;ORG-PO-1;5;Episode IV was added to the start of the text crawl in the 1981 theatrical re-release
+N9;ORG-PO-1;12;Episode IV had already seen Luke decide to become a Jedi and Obi-Wan's final confrontation with Vader.
+</D002>
+
+<D003>
+There are 3 John Wick movies, excluding spin-offs.;100;NO
+N1;ORG-PO-2;1;John Wick: Chapter 2
+N2;ORG-PO-2;1;John Wick: Chapter 3 – Parabellum
+N3;ORG-PO-2;6;John Wick (2014)
+</D003>
+
+<D004>
+Chris Evans;85;NO
+R1;ORG-PO-2;2;Anthony Mackie
+B2;ORG-PO-1;6;Washington
+N3;ORG-PO-1;6;The Manchurian Candidate
+B4;ORG-PO-1;6;Captain America
+N5;ORG-PO-2;19;Chris Evans
+</D004>
+
+<D005>
+Rogers;60;YES
+R1;ORG-PO-2;1;Rogers
+</D005>
